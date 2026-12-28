@@ -2,7 +2,7 @@
 
 [![Online Judge](https://img.shields.io/badge/CodeAC-考研机试专区-blue)](https://codeac.com.cn/kaoyan)
 [![Universities](https://img.shields.io/badge/覆盖高校-130%20所-brightgreen)](https://codeac.com.cn/kaoyan)
-[![Problems](https://img.shields.io/badge/历年真题-3817%2B%20题-orange)](https://codeac.com.cn/kaoyan)
+[![Problems](https://img.shields.io/badge/历年真题-4000%2B%20题-orange)](https://codeac.com.cn/kaoyan)
 [![Free](https://img.shields.io/badge/免费试刷-258%20题-purple)](https://codeac.com.cn/kaoyan)
 
 本仓库按中国七大地区（华北、华东、华中、华南、西南、西北、东北）汇总了全国 **130 所高校** 的计算机考研复试机试（及保研夏令营上机）考情统计、覆盖年份、高频考点模块与在线评测直达入口。
@@ -10,6 +10,7 @@
 - **在线评测与题库总入口（免配环境 + 全套测试点 + 官方 C++17 题解）**：https://codeac.com.cn/kaoyan
 - **全国 130 校考研机试备考总览**：https://codeac.com.cn/blog/3
 - **当前开放免费试刷真题**：共 **258 道**（打开网页即可直接提交评测）
+- **配套系统课程**：[《CodeAC C++ 算法编程基础课（8 讲 + 99 题）》](#系统课程推荐c-基础--考研机试体系课) ｜ [《CodeAC 计算机考研机试 12 讲体系课》](#系统课程推荐c-基础--考研机试体系课)
 
 ---
 
@@ -218,3 +219,48 @@
 | | 第 8 讲 搜索与剪枝 | DFS 全排列/组合、BFS 迷宫最短路、状态去重 |
 | **第三阶段：高分拉分** | 第 9 讲 并查集与最小生成树 | 路径压缩并查集、Kruskal、Prim |
 | | 第 10 讲 图论最短路与拓扑 | 堆优化 Dijkstra、Floyd、拓扑排序与判环 |
+| | 第 11 讲 基础动态规划 | 线性 DP（LIS/LCS）、01 背包、完全背包、多重背包 |
+| | 第 12 讲 进阶 DP | 区间 DP、树形 DP、状态压缩 DP |
+
+---
+
+## 系统课程推荐（C++ 基础 + 考研机试体系课）
+
+### 1. 《CodeAC C++ 算法编程基础课》（8 讲 + 99 道精选打卡题）
+- **适用人群**：编程零基础、跨专业初学者、算法竞赛与数据结构入门学习者；
+- **核心内容**：涵盖开发环境配置（CodeAC 云 IDE / Dev-C++ / VS Code）、变量与顺序语句、分支与循环、一维/二维数组、字符串与 `std::string`、函数与递归、结构体/类/指针与引用、常用 STL 容器与库函数；
+- **学习方式**：配套互动式可视化教学课件 + 99 道分梯度在线打卡题 + 逐题标准 C++17 代码，快速打通从“零基础语法”到“独立写算法题”的最后一公里。
+- **在线学习入口**：https://codeac.com.cn
+
+### 2. 《CodeAC 计算机考研机试 12 讲体系课》（4 阶段 × 12 章 × 42 核心知识点）
+- **适用人群**：准备计算机考研复试机试、保研夏令营上机的同学，尤其是时间紧张（20–45 天）或缺少系统刷题路线的考生；
+- **核心亮点**：
+  - 紧扣全国 130 所高校近 4,000 道真题大数据命题规律，系统讲透模拟、排序与 STL、字符串与 KMP、数论、二分/双指针/前缀和差分、树与二叉树、贪心、DFS/BFS 搜索、并查集与最短路、线性与背包 DP 等全部 12 大高频专题；
+  - 每讲固定节奏：**原理与交互式动画课件 → 考场标准 C++17 模板 → 经典母题精讲 → 近年高校真题实战**；
+  - **题库联动福利**：报名课程即**免费解锁 [CodeAC 考研机试专区](https://codeac.com.cn/kaoyan) 内全部 130 所高校历年真题库**，无需单独购买题库。
+- **课程与题库直达**：https://codeac.com.cn/kaoyan
+
+---
+
+## 考场必备 C++17 标准模板
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    // 考场 ACM/OI 模式通用 I/O 加速模板
+    // 注意：开启后勿混用 scanf/printf 与 cin/cout
+    return 0;
+}
+```
+
+---
+
+## 备考交流
+
+- **在线刷题平台**：[CodeAC 考研机试专区](https://codeac.com.cn/kaoyan)
+- **算法交流 QQ 群**：`697014687`（进群交流真题思路、领取 12 章核心代码模板清单）
