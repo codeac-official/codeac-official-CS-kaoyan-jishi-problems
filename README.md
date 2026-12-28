@@ -1,141 +1,220 @@
-# codeac-official-CS-kaoyan-jishi-problems
-各高校计算机考研机试真题
-# 计算机考研复试机试各校历年真题汇总与备考指南
+# 计算机考研复试机试全国高校真题导航指南（130 所高校 · 3817+ 真题）
 
-> 面向 **2026 / 2027 计算机考研复试 & 保研夏令营机试** 的一站式开源备考仓库：汇总全国高校历年机试真题在线刷题入口、各校考情特点、30 天冲刺路线与高频 C++ 算法模板。
->
-> 🔗 **全站高校历年真题在线评测（支持按高校与年份刷题 + 自动追踪 AC 进度）**：[CodeAC 考研机试专区](https://codeac.com.cn/kaoyan)
+[![Online Judge](https://img.shields.io/badge/CodeAC-考研机试专区-blue)](https://codeac.com.cn/kaoyan)
+[![Universities](https://img.shields.io/badge/覆盖高校-130%20所-brightgreen)](https://codeac.com.cn/kaoyan)
+[![Problems](https://img.shields.io/badge/历年真题-3817%2B%20题-orange)](https://codeac.com.cn/kaoyan)
+[![Free](https://img.shields.io/badge/免费试刷-258%20题-purple)](https://codeac.com.cn/kaoyan)
 
----
+本仓库按中国七大地区（华北、华东、华中、华南、西南、西北、东北）汇总了全国 **130 所高校** 的计算机考研复试机试（及保研夏令营上机）考情统计、覆盖年份、高频考点模块与在线评测直达入口。
 
-## 📌 目录
-
-- [一、全国热门高校考研机试真题汇总（在线刷题直达）](#一全国热门高校考研机试真题汇总在线刷题直达)
-- [二、考研机试 8 大高频考点与权重分布](#二考研机试-8-大高频考点与权重分布)
-- [三、初试后 30 天机试冲刺复习路线](#三初试后-30-天机试冲刺复习路线)
-- [四、CodeAC 计算机考研机试专题辅导课](#四codeac-计算机考研机试专题辅导课)
-- [五、考场必看：C++ 防丢分 Checklist](#五考场必看c-防丢分-checklist)
-- [六、仓库配套干货文章（可直接阅读）](#六仓库配套干货文章可直接阅读)
+- **在线评测与题库总入口（免配环境 + 全套测试点 + 官方 C++17 题解）**：https://codeac.com.cn/kaoyan
+- **全国 130 校考研机试备考总览**：https://codeac.com.cn/blog/3
+- **当前开放免费试刷真题**：共 **258 道**（打开网页即可直接提交评测）
 
 ---
 
-## 一、全国热门高校考研机试真题汇总（在线刷题直达）
+## 按地区快速导航
 
-> 点击「在线刷题」可直达对应高校历年真题列表，支持在线提交评测与个人 AC 进度记录（每所高校均提供免费试刷题）。
-
-### 华北地区
-
-| 高校 | 常见机试风格与高频考点 | 在线真题刷题 |
-| :--- | :--- | :--- |
-| **清华大学** | 难度最高，偏向数据结构综合、图论、DP、复杂模拟与思维题 | [清华大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6) |
-| **北京大学** | 重视算法功底，搜索（DFS/BFS）、DP、字符串与数论考察频繁 | [北京大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6) |
-| **北京航空航天大学** | 字符串解析、大模拟、树与图基础、排序与结构体处理 | [北京航空航天大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8C%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6) |
-| **北京理工大学** | 模拟、排序、栈队列、二叉树与基础动态规划 | [北京理工大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6) |
-| **北京邮电大学** | 题量大、重基础与熟练度：日期模拟、进制转换、哈夫曼树、最短路、并查集 | [北京邮电大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8C%97%E4%BA%AC%E9%82%AE%E7%94%B5%E5%A4%A7%E5%AD%A6) |
-| **中国人民大学** | 偏实用数据结构、模拟、排序、基础图论与 DP | [中国人民大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6) |
-| **中国科学院大学** | 各所风格略有差异，整体重算法思维、图论、DP 与字符串 | [中国科学院大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6) |
-| **天津大学** | 模拟、数学、简单图论与数据结构基础 | [天津大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%A4%A9%E6%B4%A5%E5%A4%A7%E5%AD%A6) |
-| **南开大学** | 基础算法与数据结构综合，难度中等偏上 | [南开大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6) |
-| **北京交通大学** | 基础模拟、字符串处理、排序与简单搜索 | [北京交通大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8C%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6) |
-
-### 华东地区
-
-| 高校 | 常见机试风格与高频考点 | 在线真题刷题 |
-| :--- | :--- | :--- |
-| **上海交通大学** | 题面常为英文，重基础数据结构、字符串、二叉树、最短路与 DP | [上海交通大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6) |
-| **浙江大学** | 经典 PAT 风格：数据结构（树/图/堆）、模拟细节、中高级算法综合 | [浙江大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6) |
-| **复旦大学** | 重算法思维与数学推导，DP、图论、贪心、二分高频出现 | [复旦大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6) |
-| **中国科学技术大学** | 数据结构与算法并重，代码实现细节要求高 | [中国科学技术大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6) |
-| **南京大学** | 算法与编码能力并重，重思维、模拟与图/树问题 | [南京大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6) |
-| **同济大学** | 模拟、字符串、链表/树基础与经典 DP | [同济大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%90%8C%E6%B5%8E%E5%A4%A7%E5%AD%A6) |
-| **华东师范大学** | 偏 ACM 风格，重算法效率与时间复杂度优化 | [华东师范大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%8E%E4%B8%9C%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6) |
-| **东南大学** | 基础数据结构、排序、字符串与经典搜索 | [东南大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A6) |
-| **上海大学** | 模拟、字符串、二叉树恢复、并查集与最小生成树 | [上海大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%8A%E6%B5%B7%E5%A4%A7%E5%AD%A6) |
-| **南京航空航天大学** | 模拟、字符串、树与图基础 | [南京航空航天大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6) |
-| **南京理工大学** | 模拟、排序、基础数据结构与递归搜索 | [南京理工大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6) |
-| **厦门大学** | 模拟、贪心、搜索与基础动态规划 | [厦门大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6) |
-| **杭州电子科技大学** | HDOJ 经典题风：多组输入、基础 DP、图论与模拟 | [杭州电子科技大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E6%9D%AD%E5%B7%9E%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6) |
-
-### 华中、华南、西南、西北与东北地区
-
-| 高校 | 常见机试风格与高频考点 | 在线真题刷题 |
-| :--- | :--- | :--- |
-| **华中科技大学** | 机试重工程细节与基础功：链表、树、字符串、进制与大数、排序 | [华中科技大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6) |
-| **武汉大学** | 重基础与代码规范，模拟、字符串、搜索与 DP 均衡考察 | [武汉大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6) |
-| **哈尔滨工业大学** | 模拟、数据结构、图论与动态规划，强调编码严谨性 | [哈尔滨工业大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6) |
-| **中山大学** | 英文题面常见，算法综合度较高，重思维、图论与 DP | [中山大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6) |
-| **华南理工大学** | 模拟、贪心、基础数据结构与搜索 | [华南理工大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6) |
-| **电子科技大学** | 算法思维、图论、DP 与字符串处理 | [电子科技大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6) |
-| **四川大学** | 模拟、字符串、树与基础算法 | [四川大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6) |
-| **西安交通大学** | 模拟、数学、排序、基础图论与 DP | [西安交通大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6) |
-| **西北工业大学** | 模拟、字符串、二叉树与基础算法 | [西北工业大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6) |
-| **西安电子科技大学** | 模拟、贪心、搜索、基础图论与 DP | [西安电子科技大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E8%A5%BF%E5%AE%89%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6) |
-| **中南大学** | 基础模拟、排序、字符串与经典数据结构 | [中南大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E4%B8%AD%E5%8D%97%E5%A4%A7%E5%AD%A6) |
-| **吉林大学** | 模拟、搜索、基础 DP 与图论 | [吉林大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6) |
-| **大连理工大学** | 模拟、字符串、数据结构与经典搜索 | [大连理工大学考研机试真题](https://codeac.com.cn/kaoyan/school/%E5%A4%A7%E8%BF%9E%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6) |
-
-> 更多 100+ 所高校历年真题持续收录中，可在 [CodeAC 考研机试专区](https://codeac.com.cn/kaoyan) 左侧直接搜索你的目标院校。
+- [1. 华北地区（北京 / 天津 / 河北 / 山西 / 内蒙古 · 32 所）](#1-华北地区北京-天津-河北-山西-内蒙古-32-所)
+- [2. 华东地区（上海 / 江苏 / 浙江 / 安徽 / 福建 / 江西 / 山东 · 41 所）](#2-华东地区上海-江苏-浙江-安徽-福建-江西-山东-41-所)
+- [3. 华中地区（湖北 / 湖南 / 河南 · 18 所）](#3-华中地区湖北-湖南-河南-18-所)
+- [4. 华南地区（广东 / 海南 · 10 所）](#4-华南地区广东-海南-10-所)
+- [5. 西南地区（四川 / 重庆 / 贵州 / 云南 · 13 所）](#5-西南地区四川-重庆-贵州-云南-13-所)
+- [6. 西北地区（陕西 / 甘肃 / 新疆 · 10 所）](#6-西北地区陕西-甘肃-新疆-10-所)
+- [7. 东北地区（黑龙江 / 吉林 / 辽宁 · 6 所）](#7-东北地区黑龙江-吉林-辽宁-6-所)
 
 ---
 
-## 二、考研机试 8 大高频考点与权重分布
+### 1. 华北地区（北京 / 天津 / 河北 / 山西 / 内蒙古 · 共 32 所）
 
-统计近 10 年全国计算机考研机试真题，**80% 以上的得分点**集中在以下 8 个模块：
-
-1. **模拟与字符串处理（约 25%）**：日期计算（闰年/星期几）、进制转换、大整数加减乘、表达式求值、自定义结构体多关键字排序。
-2. **STL 容器与基础数据结构（约 15%）**：`vector`、`string`、`map` / `unordered_map`、`set`、`stack`、`queue`、`priority_queue`。
-3. **树与二叉树（约 15%）**：先序+中序恢复二叉树、层序遍历、二叉搜索树（BST）、哈夫曼树（优先队列）、树的直径/LCA。
-4. **搜索：DFS 与 BFS（约 12%）**：迷宫最短路（BFS）、状态空间搜索（倒水问题/八数码）、回溯与排列组合（DFS + 剪枝）。
-5. **图论基础（约 10%）**：并查集（连通分量）、最小生成树（Kruskal / Prim）、最短路（Dijkstra / Floyd）、拓扑排序。
-6. **动态规划（约 12%）**：线性 DP（LIS / LCS / 最大子段和）、01 背包与完全背包、简单区间 DP / 树形 DP。
-7. **贪心与二分（约 6%）**：区间调度、活动安排、二分查找 / 二分答案。
-8. **基础数论与数学（约 5%）**：GCD/LCM、埃氏筛/线性筛素数、快速幂、质因数分解。
-
----
-
-## 三、初试后 30 天机试冲刺复习路线
-
-| 阶段 | 时间 | 目标与动作 |
-| :--- | :--- | :--- |
-| **第 1 阶段：语法与模板筑基** | Day 1 - Day 7 | 熟练掌握 C++ STL 常用容器与排序写法，手敲模拟、字符串、日期、进制转换等基础题 25 ~ 30 道，保证第 1-2 题稳拿满分 |
-| **第 2 阶段：核心算法突破** | Day 8 - Day 18 | 按专题集中突破：二叉树 → DFS/BFS → 并查集/最小生成树/Dijkstra → 经典线性 DP 与背包，每个专题刷 8~10 道母题 |
-| **第 3 阶段：目标院校真题实战** | Day 19 - Day 26 | 在 [CodeAC 考研机试专区](https://codeac.com.cn/kaoyan) 定位目标院校，按年份倒序限时刷完近 5~8 年真题，摸清出题习惯与易错点 |
-| **第 4 阶段：套题模考与错题复盘** | Day 27 - Day 30 | 每天 1 套限时 2~3 小时完整模拟，复盘错题本与模板代码，确保考场能 10 分钟内盲敲出 Dijkstra / 并查集 / 背包 / 建树模板 |
-
----
-
-## 四、CodeAC 计算机考研机试专题辅导课
-
-如果你基础比较薄弱、自己刷题容易卡壳，或者备考时间紧、想用最短时间系统过一遍高频考点，可以同步跟学 **CodeAC 计算机考研机试专题辅导课**：
-
-- **按知识专题系统拆解**：围绕模拟与 STL、二叉树、DFS/BFS 搜索、并查集/最小生成树/最短路、线性 DP 与背包、贪心/二分/数论等核心专题循序推进，不盲目刷题海。
-- **每专题三步闭环讲解**：
-  1. **先讲知识点**：把底层原理、常见变形与复杂度边界讲透；
-  2. **再讲模板题**：手把手带写考场可直接套用的标准代码模板，练成肌肉记忆；
-  3. **最后精讲考研真题**：精选各高校高频考研机试原题实战演练，把“听懂”真正转化为“能 AC”。
-- **站内一站式闭环**：配套在线评测、打卡排行与代码复盘，报名辅导课还将**自动解锁 [CodeAC 考研机试专区](https://codeac.com.cn/kaoyan) 全站高校历年真题**。
-- 🔗 课程入口：[CodeAC 计算机考研机试专题辅导课](https://codeac.com.cn/activity/15)
-
----
-
-## 五、考场必看：C++ 防丢分 Checklist
-
-- **数据范围与溢出**：凡是涉及求和、乘积或数值达到 $10^9$，直接用 `long long`，避免 `int` 溢出。
-- **多组输入处理**：注意题目是否说“多组测试数据直到文件尾”，用 `while (cin >> n)` 或 `while (scanf("%d", &n) != EOF)`。
-- **读取整行字符串**：`cin >> n` 后接 `getline(cin, s)` 务必先用 `cin.ignore()` 吃掉残留换行符。
-- **加速输入输出**：数据量 $\ge 10^5$ 时，加上 `ios::sync_with_stdio(false); cin.tie(nullptr);`（注意此时不要混用 `scanf`/`printf`）。
-- **边界用例自测**：交题前手动测 3 组极端数据：`n = 0` 或 `n = 1`、全相同元素、最大范围边界值。
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **北京大学** | 146 题 | 2024–2026 | 模拟/矩阵、搜索/图论、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京大学) | [查看分析](https://codeac.com.cn/blog/4) |
+| **清华大学** | 134 题 | 2020–2026 | 模拟/矩阵、数学/数论、DP/递推 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/清华大学) | [查看分析](https://codeac.com.cn/blog/5) |
+| **北京邮电大学** | 101 题 | 2016–2026 | 模拟/矩阵、数学/数论、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京邮电大学) | [查看分析](https://codeac.com.cn/blog/7) |
+| **天津大学** | 88 题 | 2018–2026 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/天津大学) | [查看分析](https://codeac.com.cn/blog/22) |
+| **北京航空航天大学** | 69 题 | 2019–2026 | 模拟/矩阵、字符串、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京航空航天大学) | [查看分析](https://codeac.com.cn/blog/24) |
+| **北京理工大学** | 64 题 | 2017–2025 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京理工大学) | [查看分析](https://codeac.com.cn/blog/25) |
+| **北京林业大学** | 51 题 | 2017–2023 | 树/数据结构、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京林业大学) | [查看分析](https://codeac.com.cn/blog/51) |
+| **北京师范大学** | 36 题 | 2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京师范大学) | [查看分析](https://codeac.com.cn/blog/30) |
+| **南开大学** | 23 题 | 历年真题 | 数学/数论、模拟/矩阵、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南开大学) | [查看分析](https://codeac.com.cn/blog/33) |
+| **北京科技大学** | 22 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京科技大学) | [查看分析](https://codeac.com.cn/blog/12) |
+| **中北大学** | 20 题 | 2025 | 模拟/矩阵、字符串、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中北大学) | [查看分析](https://codeac.com.cn/blog/89) |
+| **中国传媒大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国传媒大学) | [查看分析](https://codeac.com.cn/blog/58) |
+| **中国民航大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国民航大学) | [查看分析](https://codeac.com.cn/blog/90) |
+| **中国石油大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国石油大学) | [查看分析](https://codeac.com.cn/blog/59) |
+| **中央民族大学** | 20 题 | 历年真题 | 模拟/矩阵、排序/二分、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中央民族大学) | [查看分析](https://codeac.com.cn/blog/35) |
+| **北京信息科技大学** | 20 题 | 2021 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京信息科技大学) | [查看分析](https://codeac.com.cn/blog/93) |
+| **北京工业大学** | 20 题 | 2019 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京工业大学) | [查看分析](https://codeac.com.cn/blog/61) |
+| **北京工商大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京工商大学) | [查看分析](https://codeac.com.cn/blog/94) |
+| **北方工业大学** | 20 题 | 历年真题 | 排序/二分、字符串、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北方工业大学) | [查看分析](https://codeac.com.cn/blog/95) |
+| **呼和浩特民族学院** | 20 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/呼和浩特民族学院) | [查看分析](https://codeac.com.cn/blog/96) |
+| **天津工业大学** | 20 题 | 2024 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/天津工业大学) | [查看分析](https://codeac.com.cn/blog/97) |
+| **天津师范大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/天津师范大学) | [查看分析](https://codeac.com.cn/blog/98) |
+| **山西大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/山西大学) | [查看分析](https://codeac.com.cn/blog/100) |
+| **河北工业大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/河北工业大学) | [查看分析](https://codeac.com.cn/blog/68) |
+| **河北科技大学** | 19 题 | 2023 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/河北科技大学) | [查看分析](https://codeac.com.cn/blog/122) |
+| **首都师范大学** | 18 题 | 历年真题 | 数学/数论、排序/二分、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/首都师范大学) | [查看分析](https://codeac.com.cn/blog/128) |
+| **中国科学院** | 14 题 | 2023–2025 | 模拟、字符串、数学 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国科学院) | [查看分析](https://codeac.com.cn/blog/130) |
+| **中国人民大学** | 13 题 | 2024–2025 | 数学/数论、DP/递推 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国人民大学) | [查看分析](https://codeac.com.cn/blog/42) |
+| **中国科学院大学** | 10 题 | 2021–2025 | 模拟/矩阵、DP/递推、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国科学院大学) | [查看分析](https://codeac.com.cn/blog/44) |
+| **北京化工大学** | 10 题 | 历年真题 | 模拟/矩阵、排序/二分、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京化工大学) | [查看分析](https://codeac.com.cn/blog/79) |
+| **北京交通大学** | 7 题 | 2024–2025 | 模拟/矩阵、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/北京交通大学) | [查看分析](https://codeac.com.cn/blog/81) |
+| **中国农业大学** | 2 题 | 历年真题 | 模拟、字符串、数学 | 1 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国农业大学) | [查看分析](https://codeac.com.cn/blog/48) |
 
 ---
 
-## 六、仓库配套干货文章（可直接阅读）
+### 2. 华东地区（上海 / 江苏 / 浙江 / 安徽 / 福建 / 江西 / 山东 · 共 41 所）
 
-- 📖 [计算机考研复试机试零基础 30 天逆袭攻略（附高频考点与刷题路线）](./articles/01-知乎高赞-计算机考研复试机试零基础30天上岸攻略.md)
-- 💻 [考研机试必背 C++ STL 与 8 大高频算法模板大全（可直接背诵）](./articles/02-CSDN爆款-考研机试必背C++STL与高频算法模板大全.md)
-- 🏫 [全国 15 所热门计算机名校考研机试考情盘点与真题汇总](./articles/03-热门名校机试考情盘点与真题直达.md)
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **复旦大学** | 121 题 | 2020–2026 | DP/递推、模拟/矩阵、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/复旦大学) | [查看分析](https://codeac.com.cn/blog/19) |
+| **浙江大学** | 106 题 | 2019–2025 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/浙江大学) | [查看分析](https://codeac.com.cn/blog/20) |
+| **华东师范大学** | 81 题 | 2020–2026 | 模拟/矩阵、数学/数论、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/华东师范大学) | [查看分析](https://codeac.com.cn/blog/8) |
+| **上海交通大学** | 75 题 | 2021–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/上海交通大学) | [查看分析](https://codeac.com.cn/blog/6) |
+| **南京邮电大学** | 65 题 | 2023–2025 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南京邮电大学) | [查看分析](https://codeac.com.cn/blog/18) |
+| **浙江工商大学** | 65 题 | 2021–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/浙江工商大学) | [查看分析](https://codeac.com.cn/blog/1) |
+| **中国科学技术大学** | 63 题 | 2022–2026 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国科学技术大学) | [查看分析](https://codeac.com.cn/blog/26) |
+| **南京理工大学** | 54 题 | 2015–2023 | 搜索/图论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南京理工大学) | [查看分析](https://codeac.com.cn/blog/15) |
+| **东华大学** | 52 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/东华大学) | [查看分析](https://codeac.com.cn/blog/50) |
+| **苏州大学** | 51 题 | 2024–2026 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/苏州大学) | [查看分析](https://codeac.com.cn/blog/14) |
+| **上海财经大学** | 28 题 | 2025 | 排序/二分、数学/数论、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/上海财经大学) | [查看分析](https://codeac.com.cn/blog/53) |
+| **南京大学** | 27 题 | 2024–2025 | 模拟/矩阵、DP/递推、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南京大学) | [查看分析](https://codeac.com.cn/blog/31) |
+| **上海大学** | 25 题 | 2016–2026 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/上海大学) | [查看分析](https://codeac.com.cn/blog/54) |
+| **山东科技大学** | 25 题 | 2019–2025 | 模拟/矩阵、数学/数论、树/数据结构 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/山东科技大学) | [查看分析](https://codeac.com.cn/blog/86) |
+| **福州大学** | 25 题 | 2019 | 数学/数论、模拟/矩阵、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/福州大学) | [查看分析](https://codeac.com.cn/blog/55) |
+| **合肥工业大学** | 22 题 | 2016–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/合肥工业大学) | [查看分析](https://codeac.com.cn/blog/56) |
+| **安徽大学** | 22 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/安徽大学) | [查看分析](https://codeac.com.cn/blog/57) |
+| **浙江工业大学** | 21 题 | 2025 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/浙江工业大学) | [查看分析](https://codeac.com.cn/blog/87) |
+| **东华理工大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/东华理工大学) | [查看分析](https://codeac.com.cn/blog/88) |
+| **中国海洋大学** | 20 题 | 2024–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国海洋大学) | [查看分析](https://codeac.com.cn/blog/11) |
+| **中国药科大学** | 20 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国药科大学) | [查看分析](https://codeac.com.cn/blog/60) |
+| **南昌大学** | 20 题 | 2019 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南昌大学) | [查看分析](https://codeac.com.cn/blog/63) |
+| **山东理工大学** | 20 题 | 2013 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/山东理工大学) | [查看分析](https://codeac.com.cn/blog/99) |
+| **江苏大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/江苏大学) | [查看分析](https://codeac.com.cn/blog/102) |
+| **浙江理工大学** | 20 题 | 历年真题 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/浙江理工大学) | [查看分析](https://codeac.com.cn/blog/106) |
+| **温州大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/温州大学) | [查看分析](https://codeac.com.cn/blog/108) |
+| **苏州科技大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/苏州科技大学) | [查看分析](https://codeac.com.cn/blog/109) |
+| **南京信息工程大学** | 19 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南京信息工程大学) | [查看分析](https://codeac.com.cn/blog/116) |
+| **南京农业大学** | 19 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南京农业大学) | [查看分析](https://codeac.com.cn/blog/72) |
+| **宁波大学** | 19 题 | 2017–2023 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/宁波大学) | [查看分析](https://codeac.com.cn/blog/118) |
+| **常州大学** | 19 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/常州大学) | [查看分析](https://codeac.com.cn/blog/119) |
+| **江南大学** | 19 题 | 2026 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/江南大学) | [查看分析](https://codeac.com.cn/blog/74) |
+| **江苏师范大学** | 19 题 | 2025 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/江苏师范大学) | [查看分析](https://codeac.com.cn/blog/121) |
+| **厦门大学** | 18 题 | 2024–2025 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/厦门大学) | [查看分析](https://codeac.com.cn/blog/37) |
+| **安徽师范大学** | 18 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/安徽师范大学) | [查看分析](https://codeac.com.cn/blog/126) |
+| **山东大学** | 17 题 | 2020–2025 | 模拟/矩阵、数学/数论、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/山东大学) | [查看分析](https://codeac.com.cn/blog/39) |
+| **同济大学** | 15 题 | 2025 | 模拟/矩阵、字符串、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/同济大学) | [查看分析](https://codeac.com.cn/blog/41) |
+| **济南大学** | 15 题 | 2020–2025 | 模拟/矩阵、字符串、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/济南大学) | [查看分析](https://codeac.com.cn/blog/129) |
+| **杭州电子科技大学** | 13 题 | 2019 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/杭州电子科技大学) | [查看分析](https://codeac.com.cn/blog/132) |
+| **中国矿业大学** | 5 题 | 历年真题 | 字符串、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国矿业大学) | [查看分析](https://codeac.com.cn/blog/83) |
+| **东南大学** | 1 题 | 历年真题 | 数学/数论 | 1 题 | [进入题库](https://codeac.com.cn/kaoyan/school/东南大学) | [查看分析](https://codeac.com.cn/blog/49) |
 
 ---
 
-### ⭐ 如果这个仓库帮到了你
+### 3. 华中地区（湖北 / 湖南 / 河南 · 共 18 所）
 
-欢迎点个 **Star** 收藏备用！如果你也在准备复试机试，欢迎前往 [CodeAC 考研机试专区](https://codeac.com.cn/kaoyan) 在线刷各校历年真题；如果需要系统视频精讲与高频母题带刷，也可以直接查看 [CodeAC 计算机考研机试专题辅导课](https://codeac.com.cn/activity/15)。
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **华中科技大学** | 93 题 | 2019–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/华中科技大学) | [查看分析](https://codeac.com.cn/blog/21) |
+| **中南大学** | 82 题 | 2023–2026 | 模拟/矩阵、数学/数论、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中南大学) | [查看分析](https://codeac.com.cn/blog/23) |
+| **武汉大学** | 51 题 | 2022–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/武汉大学) | [查看分析](https://codeac.com.cn/blog/27) |
+| **华中农业大学** | 20 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/华中农业大学) | [查看分析](https://codeac.com.cn/blog/62) |
+| **国防科技大学** | 20 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/国防科技大学) | [查看分析](https://codeac.com.cn/blog/36) |
+| **武汉理工大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/武汉理工大学) | [查看分析](https://codeac.com.cn/blog/67) |
+| **武汉纺织大学** | 20 题 | 历年真题 | 排序/二分、模拟/矩阵、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/武汉纺织大学) | [查看分析](https://codeac.com.cn/blog/101) |
+| **河南大学** | 20 题 | 2019 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/河南大学) | [查看分析](https://codeac.com.cn/blog/103) |
+| **河南师范大学** | 20 题 | 2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/河南师范大学) | [查看分析](https://codeac.com.cn/blog/104) |
+| **河南科技学院** | 20 题 | 历年真题 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/河南科技学院) | [查看分析](https://codeac.com.cn/blog/105) |
+| **郑州航空工业管理学院** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/郑州航空工业管理学院) | [查看分析](https://codeac.com.cn/blog/111) |
+| **长沙理工大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/长沙理工大学) | [查看分析](https://codeac.com.cn/blog/112) |
+| **武汉科技大学** | 19 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/武汉科技大学) | [查看分析](https://codeac.com.cn/blog/120) |
+| **湖北工业大学** | 14 题 | 2023 | 模拟/矩阵、数学/数论、树/数据结构 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/湖北工业大学) | [查看分析](https://codeac.com.cn/blog/131) |
+| **湘潭大学** | 13 题 | 2024–2025 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/湘潭大学) | [查看分析](https://codeac.com.cn/blog/133) |
+| **湖南大学** | 9 题 | 2023–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/湖南大学) | [查看分析](https://codeac.com.cn/blog/45) |
+| **郑州大学** | 6 题 | 2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/郑州大学) | [查看分析](https://codeac.com.cn/blog/82) |
+| **中国地质大学（武汉）** | 4 题 | 历年真题 | 模拟/矩阵、树/数据结构、搜索/图论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中国地质大学（武汉）) | [查看分析](https://codeac.com.cn/blog/84) |
+
+---
+
+### 4. 华南地区（广东 / 海南 · 共 10 所）
+
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **暨南大学** | 46 题 | 2015–2025 | 模拟/矩阵、排序/二分、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/暨南大学) | [查看分析](https://codeac.com.cn/blog/16) |
+| **深圳大学** | 46 题 | 2024–2025 | 排序/二分、模拟/矩阵、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/深圳大学) | [查看分析](https://codeac.com.cn/blog/13) |
+| **中山大学** | 39 题 | 2018–2025 | 模拟/矩阵、字符串、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/中山大学) | [查看分析](https://codeac.com.cn/blog/29) |
+| **佛山大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/佛山大学) | [查看分析](https://codeac.com.cn/blog/91) |
+| **海南师范大学** | 20 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/海南师范大学) | [查看分析](https://codeac.com.cn/blog/107) |
+| **华南农业大学** | 19 题 | 历年真题 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/华南农业大学) | [查看分析](https://codeac.com.cn/blog/115) |
+| **南方科技大学** | 19 题 | 历年真题 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/南方科技大学) | [查看分析](https://codeac.com.cn/blog/117) |
+| **海南大学** | 19 题 | 2025 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/海南大学) | [查看分析](https://codeac.com.cn/blog/75) |
+| **华南师范大学** | 18 题 | 2023 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/华南师范大学) | [查看分析](https://codeac.com.cn/blog/77) |
+| **华南理工大学** | 6 题 | 历年真题 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/华南理工大学) | [查看分析](https://codeac.com.cn/blog/47) |
+
+---
+
+### 5. 西南地区（四川 / 重庆 / 贵州 / 云南 · 共 13 所）
+
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **四川大学** | 41 题 | 2019–2026 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/四川大学) | [查看分析](https://codeac.com.cn/blog/10) |
+| **贵州大学** | 35 题 | 2018–2025 | 模拟/矩阵、排序/二分、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/贵州大学) | [查看分析](https://codeac.com.cn/blog/52) |
+| **四川农业大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/四川农业大学) | [查看分析](https://codeac.com.cn/blog/65) |
+| **西南大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西南大学) | [查看分析](https://codeac.com.cn/blog/69) |
+| **西南科技大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西南科技大学) | [查看分析](https://codeac.com.cn/blog/110) |
+| **云南民族大学** | 19 题 | 2023 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/云南民族大学) | [查看分析](https://codeac.com.cn/blog/113) |
+| **西南交通大学** | 19 题 | 2026 | 数学/数论、模拟/矩阵、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西南交通大学) | [查看分析](https://codeac.com.cn/blog/76) |
+| **贵州财经大学** | 19 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/贵州财经大学) | [查看分析](https://codeac.com.cn/blog/124) |
+| **重庆科技大学** | 19 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/重庆科技大学) | [查看分析](https://codeac.com.cn/blog/125) |
+| **成都理工大学** | 18 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/成都理工大学) | [查看分析](https://codeac.com.cn/blog/127) |
+| **重庆大学** | 18 题 | 2023–2024 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/重庆大学) | [查看分析](https://codeac.com.cn/blog/38) |
+| **云南大学** | 17 题 | 2025 | 模拟/矩阵、排序/二分、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/云南大学) | [查看分析](https://codeac.com.cn/blog/78) |
+| **西南石油大学** | 6 题 | 2023–2025 | 模拟/矩阵、字符串、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西南石油大学) | [查看分析](https://codeac.com.cn/blog/134) |
+
+---
+
+### 6. 西北地区（陕西 / 甘肃 / 新疆 · 共 10 所）
+
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **西北工业大学** | 104 题 | 2018–2026 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西北工业大学) | [查看分析](https://codeac.com.cn/blog/9) |
+| **西北农林科技大学** | 26 题 | 2018–2025 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西北农林科技大学) | [查看分析](https://codeac.com.cn/blog/32) |
+| **兰州大学** | 21 题 | 2017–2019 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/兰州大学) | [查看分析](https://codeac.com.cn/blog/34) |
+| **兰州理工大学** | 20 题 | 2024–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/兰州理工大学) | [查看分析](https://codeac.com.cn/blog/92) |
+| **西安电子科技大学** | 20 题 | 2009–2025 | 模拟/矩阵、排序/二分、数学/数论 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西安电子科技大学) | [查看分析](https://codeac.com.cn/blog/17) |
+| **长安大学** | 20 题 | 历年真题 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/长安大学) | [查看分析](https://codeac.com.cn/blog/70) |
+| **新疆大学** | 19 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/新疆大学) | [查看分析](https://codeac.com.cn/blog/73) |
+| **西安理工大学** | 19 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西安理工大学) | [查看分析](https://codeac.com.cn/blog/123) |
+| **西安交通大学** | 13 题 | 历年真题 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西安交通大学) | [查看分析](https://codeac.com.cn/blog/43) |
+| **西北大学** | 10 题 | 2023 | 模拟/矩阵、数学/数论、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/西北大学) | [查看分析](https://codeac.com.cn/blog/80) |
+
+---
+
+### 7. 东北地区（黑龙江 / 吉林 / 辽宁 · 共 6 所）
+
+| 院校 | 真题数 | 覆盖年份 | 高频考点 | 免费试刷 | CodeAC 在线刷题 | 考情深度拆解 |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: |
+| **哈尔滨工业大学** | 40 题 | 2021–2025 | 模拟/矩阵、数学/数论、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/哈尔滨工业大学) | [查看分析](https://codeac.com.cn/blog/28) |
+| **哈尔滨工程大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/哈尔滨工程大学) | [查看分析](https://codeac.com.cn/blog/64) |
+| **大连海事大学** | 20 题 | 历年真题 | 数学/数论、模拟/矩阵、排序/二分 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/大连海事大学) | [查看分析](https://codeac.com.cn/blog/66) |
+| **东北师范大学** | 19 题 | 历年真题 | 数学/数论、排序/二分、模拟/矩阵 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/东北师范大学) | [查看分析](https://codeac.com.cn/blog/71) |
+| **吉林大学** | 15 题 | 2024–2025 | 模拟/矩阵、数学/数论、树/数据结构 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/吉林大学) | [查看分析](https://codeac.com.cn/blog/40) |
+| **东北大学** | 6 题 | 历年真题 | 模拟/矩阵、排序/二分、字符串 | 2 题 | [进入题库](https://codeac.com.cn/kaoyan/school/东北大学) | [查看分析](https://codeac.com.cn/blog/46) |
+
+---
+
+## 考研机试 12 章核心复习路线
+
+| 阶段 | 章节 | 核心知识点 |
+| :---: | :--- | :--- |
+| **第一阶段：基础必拿分** | 第 1 讲 模拟算法 | 日期差值、图形排版、矩阵螺旋、业务规则模拟 |
+| | 第 2 讲 排序与 STL | 结构体多关键字排序、`vector`/`map`/`set`/`priority_queue` |
+| | 第 3 讲 字符串与 KMP | 回文判定、进制/编码解析、字符串匹配与哈希 |
+| | 第 4 讲 数学与数论 | 素数筛、GCD/LCM、快速幂、高精度大整数 |
+| **第二阶段：中档提分** | 第 5 讲 二分与双指针 | 答案二分、滑动窗口、前缀和与差分 |
+| | 第 6 讲 树与二叉树 | 前中后序建树、层次遍历、哈夫曼树、BST、LCA |
+| | 第 7 讲 贪心算法 | 区间调度、拼数贪心、哈夫曼编码、反悔贪心 |
+| | 第 8 讲 搜索与剪枝 | DFS 全排列/组合、BFS 迷宫最短路、状态去重 |
+| **第三阶段：高分拉分** | 第 9 讲 并查集与最小生成树 | 路径压缩并查集、Kruskal、Prim |
+| | 第 10 讲 图论最短路与拓扑 | 堆优化 Dijkstra、Floyd、拓扑排序与判环 |
